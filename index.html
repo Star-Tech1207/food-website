@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TasteBite - Food Heaven</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1 class="logo">Taste<span>Bite</span></h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Delicious Meals, Delivered Fresh</h2>
+    <p>Explore our diverse menu of freshly prepared dishes made with love and passion.</p>
+    <button class="cta-btn">Order Now</button>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <h2>Our Menu</h2>
+    <div class="filter-buttons">
+      <button onclick="filterMenu('all')">All</button>
+      <button onclick="filterMenu('burger')">Burgers</button>
+      <button onclick="filterMenu('pizza')">Pizza</button>
+      <button onclick="filterMenu('dessert')">Desserts</button>
+    </div>
+
+    <div class="menu-container">
+      <div class="menu-item burger">
+        <img src="./images/Screenshot (404).png" alt="Burger">
+        <h3>Classic Beef Burger</h3>
+        <p>$8.99</p>
+      </div>
+      <div class="menu-item pizza">
+        <img src="./images/Screenshot (403).png" alt="Pizza">
+        <h3>Margherita Pizza</h3>
+        <p>$10.99</p>
+      </div>
+      <div class="menu-item dessert">
+        <img src="./images/Screenshot (405).png" alt="Dessert">
+        <h3>Chocolate Cake</h3>
+        <p>$6.50</p>
+      </div>
+      <div class="menu-item burger">
+        <img src="./images/Screenshot (407).png" alt="Burger">
+        <h3>Chicken Burger</h3>
+        <p>$7.50</p>
+      </div>
+      <div class="menu-item pizza">
+        <img src="./images/Screenshot (408).png" alt="Pizza">
+        <h3>Pepperoni Pizza</h3>
+        <p>$11.50</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <h2>About Us</h2>
+    <p>At TasteBite, we bring you mouthwatering dishes crafted with the finest ingredients. Our mission is simple — good food, good mood!</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <p>📍 Lagos, Nigeria</p>
+    <p>📞 +234 812 345 6789</p>
+    <p>✉️ hello@tastebite.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 TasteBite | Crafted with ❤️ by Esther</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
